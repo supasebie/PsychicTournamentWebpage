@@ -75,7 +75,9 @@ Exit demo mode with `adb shell am broadcast -a com.android.systemui.demo -e comm
 ### From the iOS Simulator
 
 The 1.1 shots (Lodestar, the Mindsight menu, Focus Training, the drawer) come from an iPhone 17
-Pro simulator. Release builds can't run on a simulator, so build debug with the tester surface
+Pro simulator. The 1.3 shots (the main menu, the Psychic Circle, the Telepathy Games invite and
+Audio Settings) come from an iPhone 17 Pro Max, which captures at 1320×2868: crop to 1320×2863
+for the same aspect ratio (`cwebp -crop 0 0 1320 2863 -resize 640 0 -q 84 -m 6`). Release builds can't run on a simulator, so build debug with the tester surface
 switched off. `TESTER_TOOLS=false` hides the tester-only controls (the drawer's Options row,
 Focus Training's Session options) without changing anything else:
 
