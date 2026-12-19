@@ -1793,6 +1793,10 @@ body.menu-open .nav__drawer {
   .news__list {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  .news__list--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (min-width: 1000px) {
@@ -2780,35 +2784,89 @@ a.hero__tag:hover {
   fill: var(--ink-faint);
 }
 
-.tp-stars circle {
-  fill: #fcd34d;
-  opacity: 0.65;
-}
-
-.tp-stars circle:nth-child(3n) {
-  fill: #7dd3fc;
-}
-
 .tp-gates rect {
   fill: rgba(233, 230, 255, 0.05);
   stroke: rgba(233, 230, 255, 0.22);
 }
 
-.tp-gate-hit {
-  fill: rgba(251, 113, 133, 0.55);
-  stroke: #fb7185;
-  filter: drop-shadow(0 0 8px #fb7185);
+.tp-key-send {
+  fill: rgba(167, 139, 250, 0.5);
+  stroke: #a78bfa;
+  filter: drop-shadow(0 0 8px #a78bfa);
 }
 
-.tp-gate-recv {
-  fill: rgba(0, 212, 255, 0.5);
+.tp-key-hit {
+  fill: rgba(255, 194, 75, 0.45);
+  stroke: #ffc24b;
+  filter: drop-shadow(0 0 8px #ffc24b);
+}
+
+.tp-syms {
+  fill: none;
+  stroke: rgba(233, 230, 255, 0.7);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tp-card {
+  fill: rgba(233, 230, 255, 0.07);
+  stroke: rgba(167, 139, 250, 0.55);
+  stroke-width: 1.2;
+}
+
+.tp-card--down {
+  fill: rgba(30, 18, 66, 0.92);
+}
+
+.tp-card-back circle {
+  fill: none;
+  stroke: rgba(167, 139, 250, 0.45);
+  stroke-width: 1.4;
+}
+
+.tp-card-sym {
+  fill: none;
   stroke: var(--cyan);
-  filter: drop-shadow(0 0 8px var(--cyan));
+  stroke-width: 2;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 6px var(--cyan));
 }
 
-.tp-seed {
-  fill: #fff;
-  filter: drop-shadow(0 0 6px #fb7185);
+.tp-card-hit {
+  fill: none;
+  stroke: #ffc24b;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 8px #ffc24b);
+}
+
+.soon__badge--live {
+  color: #04121a;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+}
+
+.soon__card .soon__note {
+  margin-top: 18px;
+  font-size: 0.86rem;
+  color: var(--ink-faint);
+}
+
+.circle__h {
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  margin-bottom: 0.45em;
+}
+
+.circle__next {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: clamp(28px, 4vw, 40px);
+  color: var(--ink-dim);
+  font-size: 0.95rem;
+  text-align: center;
 }
 
 .tp-beam {
